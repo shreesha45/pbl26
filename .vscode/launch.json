@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Chrome against localhost:3001",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://localhost:3001/",
+      "webRoot": "${workspaceFolder}",
+      "userDataDir": "${workspaceFolder}/.vscode/chrome-profile",
+      "preLaunchTask": ""
+    },
+    {
+      "name": "Attach to Vite (Node)",
+      "type": "pwa-node",
+      "request": "attach",
+      "processId": "${command:PickProcess}",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
